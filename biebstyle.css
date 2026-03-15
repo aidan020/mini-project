@@ -1,0 +1,209 @@
+:root {
+    --kleur: #a78bfa;           
+    --achtergrond: #0f0f13;     
+    --kaart: #1a1a24;           
+}
+
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial;
+    background-color: var(--achtergrond);
+    color: white;
+}
+
+
+header {
+    background-color: black;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a {
+    color: gray;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background-color: var(--kleur);
+    color: white;
+}
+
+
+.banner {
+    background-image: url('images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-tekst {
+    text-align: center;
+    color: white;
+}
+
+.banner-tekst h2 {
+    font-size: 36px;
+}
+
+/* Zoekbalk */
+.zoek-sectie {
+    background-color: #13131a;
+    padding: 50px;
+    text-align: center;
+}
+
+.zoek-form {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.zoek-form input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background-color: #1e1e2a;
+    color: white;
+}
+
+.zoek-form button {
+    padding: 15px 30px;
+    background-color: var(--kleur);
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+main {
+    padding: 40px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.sectie-header {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.aantal-badge {
+    background-color: var(--kleur);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.boeken-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.boek-kaart {
+    background-color: var(--kaart);
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.boek-kaart:hover {
+    transform: translateY(-5px);
+}
+
+.boek-kaart img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.boek-info {
+    padding: 15px;
+}
+
+.boek-info h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.boek-info .auteur {
+    font-size: 13px;
+    color: gray;
+}
+
+.boek-footer-kaart {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: rgba(255,255,255,0.05);
+}
+
+.boek-prijs {
+    color: var(--kleur);
+    font-weight: bold;
+}
+
+.home-knop {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: var(--kleur);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.home-knop:hover {
+    background-color: #7c3aed;
+}
+
+footer {
+    background-color: black;
+    color: gray;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer span {
+    color: var(--kleur);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .boeken-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .boeken-grid {
+        grid-template-columns: 1fr;
+    }
+}
